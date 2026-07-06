@@ -1,0 +1,67 @@
+{
+  "expo": {
+    "name": "Easy Dairy",
+    "slug": "easy-dairy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FDF0F3"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Easy Dairy needs camera access to scan your handwritten diary pages."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Easy Dairy needs photo library access so you can pick diary images from your gallery."
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Easy Dairy needs calendar access to sync your tasks as events."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow Easy Dairy to access your photos.",
+          "savePhotosPermission": "Allow Easy Dairy to save photos.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.easydairy.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Easy Dairy uses the camera to scan your handwritten diary.",
+        "NSPhotoLibraryUsageDescription": "Easy Dairy accesses photos to let you pick diary images.",
+        "NSCalendarsUsageDescription": "Easy Dairy syncs your tasks to your calendar."
+      }
+    },
+    "android": {
+      "package": "com.easydairy.app",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_CALENDAR",
+        "android.permission.WRITE_CALENDAR"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#E8748A",
+        "foregroundImage": "./assets/adaptive-icon.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
